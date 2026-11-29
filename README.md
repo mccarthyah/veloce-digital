@@ -1,9 +1,11 @@
 # Veloce Digital Canada — GitHub Pages website
 
 ## Included
-- `index.html` — landing page for both games
+- `index.html` — landing page for all apps and games
 - `witch-garden/support.html` and `witch-garden/privacy.html`
 - `astral-boom/support.html` and `astral-boom/privacy.html`
+- `four-realms/support.html` and `four-realms/privacy.html`
+- `anatovue/support.html` and `anatovue/privacy.html`
 - `assets/style.css` — shared responsive styling
 
 ## Before publishing / App Store review
